@@ -154,3 +154,5 @@ add_action( 'init', 'philosophy_blocks_pattern_category' );
 
 require_once get_theme_file_path( 'inc/block-styles.php' );
 require_once get_theme_file_path( 'inc/updates.php' );
+
+require get_parent_theme_file_path( 'inc/showcase.php' );
